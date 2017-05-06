@@ -10,6 +10,7 @@
 * в классе Duration в функции operator+(const T &rhs)
 * в классе Duration в функции operator-(const T &rhs)
 * в классе Duration в функции operator-()
+
 Везде кидаются исключения; тесты тоже есть.
 
 здесь живет что-то
