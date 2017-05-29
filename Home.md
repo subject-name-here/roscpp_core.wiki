@@ -14,4 +14,9 @@
 Везде кидаются исключения; тесты тоже есть.
 
 Сборка:
-1. 
+
+1. Устанавливаем ROS ([http://wiki.ros.org/kinetic/Installation/Source](http://wiki.ros.org/kinetic/Installation/Source) )
+
+2. Заменим исходное ядро на наше: в папке, где создали catkin Workspace, заменим содержимое директории src/roscpp_core на то, что в этом репозитории.
+
+3. 
