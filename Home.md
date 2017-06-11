@@ -21,7 +21,7 @@
 4) make run_tests_rostime_gtest_rostime-test_time (запустит тесты из test/time.cpp)
 5) make run_tests_rostime_gtest_rostime-test_duration (запустит тесты из test/duration.cpp)
 
-Результатом станет [PASSED] (а не [FAILED], как можно подумать), если тесты успешны.
+Результатом станет [PASSED], если тесты успешно пройдены. ([FAILED] - если тесты не успешны. Но такого не должно быть.)
 
 Использовать изменения:
 
