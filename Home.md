@@ -11,9 +11,9 @@
 * в классе Duration в функции operator-(const T &rhs)
 * в классе Duration в функции operator-()
 
-Везде кидаются исключения; тесты тоже есть.
+Везде кидаются исключения; добавлены тесты на изменения.
 
-Запустить встроенные автотесты:
+## Запустить встроенные автотесты:
 
 1) перейти в директорию ./roscpp_core/rostime
 2) source /opt/ros/kinetic/setup.bash
@@ -23,7 +23,7 @@
 
 Результатом станет [PASSED], если тесты успешно пройдены. ([FAILED] - если тесты не успешны. Но такого не должно быть.)
 
-Использовать изменения:
+## Использовать изменения:
 
 1. Устанавливаем ROS, создаем workspace ([http://wiki.ros.org/kinetic/Installation/Source](http://wiki.ros.org/kinetic/Installation/Source) )
 
