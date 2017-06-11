@@ -1,4 +1,4 @@
-### Проект: "[Ros time sliently casts float times after 2038 to invalid secs/nsecs values](https://github.com/ros/ros_comm/issues/425)".
+## Проект: "[Ros time sliently casts float times after 2038 to invalid secs/nsecs values](https://github.com/ros/ros_comm/issues/425)".
 
 **Постановка задачи**: найти все баги в классах Time и Duration, связанные с неправильным кастованием времени из одного типа в другой; сделать генерацию исключений при неправильных параметрах; написать тесты на исправления.
 
