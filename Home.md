@@ -20,14 +20,16 @@
 3) cmake CMakeLists.txt
 4) make run_tests_rostime_gtest_rostime-test_time (запустит тесты из test/time.cpp)
 5) make run_tests_rostime_gtest_rostime-test_duration (запустит тесты из test/duration.cpp)
-Результатом станет [PASSED] или что-то вроде этого, если тесты успешны.
+
+Результатом станет [PASSED] (а не [FAILED], как можно подумать), если тесты успешны.
 
 Использовать изменения:
 
-1. Устанавливаем ROS ([http://wiki.ros.org/kinetic/Installation/Source](http://wiki.ros.org/kinetic/Installation/Source) )
+1. Устанавливаем ROS, создаем workspace ([http://wiki.ros.org/kinetic/Installation/Source](http://wiki.ros.org/kinetic/Installation/Source) )
 
 2. Заменим исходное ядро на наше: в папке, где создали catkin Workspace, заменим содержимое директории src/roscpp_core на то, что в этом репозитории.
 
 3. Пересобрать всё: 
 $ ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release
-(Можно не собирать всё два раза. Перед тем, как собрать проект в первый раз (если делать так, как сказано по ссылке, то перед п. 2.1.3), можно приступить к замене папки)
+
+(Можно не собирать всё два раза. Перед тем, как собрать проект в первый раз (если делать так, как сказано по ссылке, то перед п. 2.1.3), можно заменить папку и собрать)
