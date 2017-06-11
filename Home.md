@@ -25,11 +25,9 @@
 
 ## Использовать изменения:
 
-1. Устанавливаем ROS, создаем workspace ([http://wiki.ros.org/kinetic/Installation/Source](http://wiki.ros.org/kinetic/Installation/Source) )
+1. Устанавливаем ROS, создаем workspace, если это не сделано ([http://wiki.ros.org/kinetic/Installation/Source](http://wiki.ros.org/kinetic/Installation/Source))
 
 2. Заменим исходное ядро на наше: в папке, где создали catkin Workspace, заменим содержимое директории src/roscpp_core на то, что в этом репозитории.
 
 3. Пересобрать всё: 
 $ ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release
-
-(Можно не собирать всё два раза. Перед тем, как собрать проект в первый раз (если делать так, как сказано по ссылке, то перед п. 2.1.3), можно заменить папку и собрать)
